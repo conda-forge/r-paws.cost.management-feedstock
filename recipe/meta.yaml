@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.cost.management
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1af73193f2ffd3e971f32eb058c4ac43579269242e053a55bc76aef348c7de26
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
